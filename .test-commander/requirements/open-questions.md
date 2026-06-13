@@ -1,0 +1,368 @@
+# Open Questions
+
+Questions surfaced by any phase that need human input before work can proceed.
+
+> Populated by `/tc:review-requirements` (Phase 2).
+
+_(empty until Phase 2 ships.)_
+
+- [tc-knowledge/learn-from-api] [unspecified-endpoint] Recorded request GET /api/account/687139d80e46574d4becf42c returned status 200 but the spec does not declare this endpoint.
+- [tc-knowledge/learn-from-api] [unspecified-endpoint] Recorded request GET /api/crawl/688282ec0e46574d4becf4a0 returned status 200 but the spec does not declare this endpoint.
+- [tc-knowledge/learn-from-api] [unspecified-endpoint] Recorded request GET /api/event/68713f650e46574d4becf43c returned status 200 but the spec does not declare this endpoint.
+- [tc-knowledge/learn-from-api] [unspecified-endpoint] Recorded request GET /api/profile/68783e280e46574d4becf444 returned status 200 but the spec does not declare this endpoint.
+- [tc-knowledge/learn-from-api] [unspecified-endpoint] Recorded request GET /api/tagaffinity/68713d510e46574d4becf439 returned status 200 but the spec does not declare this endpoint.
+- [tc-knowledge/learn-from-api] [unspecified-endpoint] Recorded request GET /api/url/69db33a4ead1af61dec24099 returned status 200 but the spec does not declare this endpoint.
+- [tc-knowledge/learn-from-api] [unspecified-endpoint] Recorded request GET /api/user/687133d20e46574d4becf424 returned status 200 but the spec does not declare this endpoint.
+- [tc-knowledge/learn-from-api] [unspecified-endpoint] Recorded request GET /api/userevent/687141180e46574d4becf43e returned status 200 but the spec does not declare this endpoint.
+
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'setup_routers' in documents/uploaded/code/app/api.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'lifespan' in documents/uploaded/code/app/api.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'database_error_handler' in documents/uploaded/code/app/api.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'validation_error_handler' in documents/uploaded/code/app/api.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'validation_exception_handler' in documents/uploaded/code/app/api.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'not_found_error_handler' in documents/uploaded/code/app/api.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'duplicate_error_handler' in documents/uploaded/code/app/api.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'unhandled_exception_handler' in documents/uploaded/code/app/api.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'read_root' in documents/uploaded/code/app/api.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'DatabaseFactory.initialize' in documents/uploaded/code/app/db/factory.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'MongoDatabase.id_field' in documents/uploaded/code/app/db/mongodb.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'ValidationFailure.to_dict' in documents/uploaded/code/app/errors.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'ValidationError.to_dict' in documents/uploaded/code/app/errors.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'NotFoundError.to_dict' in documents/uploaded/code/app/errors.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'DuplicateError.to_dict' in documents/uploaded/code/app/errors.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'DatabaseError.to_dict' in documents/uploaded/code/app/errors.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'setup_routers' in documents/uploaded/code/app/main.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'lifespan' in documents/uploaded/code/app/main.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'read_root' in documents/uploaded/code/app/main.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'get_entities_metadata' in documents/uploaded/code/app/main.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'main' in documents/uploaded/code/app/main.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'Account.get_metadata' in documents/uploaded/code/app/models/account_model.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'Account.get_all' in documents/uploaded/code/app/models/account_model.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'Account.get' in documents/uploaded/code/app/models/account_model.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'Account.save' in documents/uploaded/code/app/models/account_model.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'Account.delete' in documents/uploaded/code/app/models/account_model.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'Crawl.get_metadata' in documents/uploaded/code/app/models/crawl_model.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'Crawl.get_all' in documents/uploaded/code/app/models/crawl_model.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'Crawl.get' in documents/uploaded/code/app/models/crawl_model.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'Crawl.save' in documents/uploaded/code/app/models/crawl_model.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'Crawl.delete' in documents/uploaded/code/app/models/crawl_model.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'Event.get_metadata' in documents/uploaded/code/app/models/event_model.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'Event.get_all' in documents/uploaded/code/app/models/event_model.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'Event.get' in documents/uploaded/code/app/models/event_model.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'Event.save' in documents/uploaded/code/app/models/event_model.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'Event.delete' in documents/uploaded/code/app/models/event_model.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'Profile.get_metadata' in documents/uploaded/code/app/models/profile_model.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'Profile.get_all' in documents/uploaded/code/app/models/profile_model.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'Profile.get' in documents/uploaded/code/app/models/profile_model.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'Profile.save' in documents/uploaded/code/app/models/profile_model.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'Profile.delete' in documents/uploaded/code/app/models/profile_model.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'TagAffinity.get_metadata' in documents/uploaded/code/app/models/tagaffinity_model.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'TagAffinity.get_all' in documents/uploaded/code/app/models/tagaffinity_model.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'TagAffinity.get' in documents/uploaded/code/app/models/tagaffinity_model.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'TagAffinity.save' in documents/uploaded/code/app/models/tagaffinity_model.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'TagAffinity.delete' in documents/uploaded/code/app/models/tagaffinity_model.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'Url.get_metadata' in documents/uploaded/code/app/models/url_model.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'Url.get_all' in documents/uploaded/code/app/models/url_model.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'Url.get' in documents/uploaded/code/app/models/url_model.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'Url.save' in documents/uploaded/code/app/models/url_model.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'Url.delete' in documents/uploaded/code/app/models/url_model.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'User.get_metadata' in documents/uploaded/code/app/models/user_model.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'User.get_all' in documents/uploaded/code/app/models/user_model.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'User.get' in documents/uploaded/code/app/models/user_model.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'User.save' in documents/uploaded/code/app/models/user_model.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'User.delete' in documents/uploaded/code/app/models/user_model.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'UserEvent.get_metadata' in documents/uploaded/code/app/models/userevent_model.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'UserEvent.get_all' in documents/uploaded/code/app/models/userevent_model.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'UserEvent.get' in documents/uploaded/code/app/models/userevent_model.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'UserEvent.save' in documents/uploaded/code/app/models/userevent_model.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'UserEvent.delete' in documents/uploaded/code/app/models/userevent_model.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'RedisCookieStore.connect' in documents/uploaded/code/app/services/auth/cookies/redis_provider.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'RedisCookieStore.set_session' in documents/uploaded/code/app/services/auth/cookies/redis_provider.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'RedisCookieStore.get_session' in documents/uploaded/code/app/services/auth/cookies/redis_provider.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'RedisCookieStore.delete_session' in documents/uploaded/code/app/services/auth/cookies/redis_provider.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'RedisCookieStore.renew_session' in documents/uploaded/code/app/services/auth/cookies/redis_provider.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'CookiesAuth.authenticate' in documents/uploaded/code/app/services/auth/cookies/redis_provider.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'CookiesAuth.login' in documents/uploaded/code/app/services/auth/cookies/redis_provider.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'CookiesAuth.logout' in documents/uploaded/code/app/services/auth/cookies/redis_provider.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'CookiesAuth.refresh' in documents/uploaded/code/app/services/auth/cookies/redis_provider.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'expose_endpoint' in documents/uploaded/code/app/services/framework/decorators.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'expose_response' in documents/uploaded/code/app/services/framework/decorators.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'login_endpoint' in documents/uploaded/code/app/services/redis_user.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'logout_endpoint' in documents/uploaded/code/app/services/redis_user.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'refresh_endpoint' in documents/uploaded/code/app/services/redis_user.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'init_router' in documents/uploaded/code/app/services/redis_user.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'load_settings' in documents/uploaded/code/app/utils.py has no docstring.
+- [tc-knowledge/learn-from-code] [undocumented-function] Public function 'deep_merge_dicts' in documents/uploaded/code/app/utils.py has no docstring.
+- [tc-knowledge/learn-from-code] [unimplemented-endpoint] Spec endpoint GET / (operationId 'read_root__get') has no matching function in the parsed code.
+- [tc-knowledge/learn-from-code] [unimplemented-endpoint] Spec endpoint GET /api/account (operationId 'list_entities_api_account_get') has no matching function in the parsed code.
+- [tc-knowledge/learn-from-code] [unimplemented-endpoint] Spec endpoint POST /api/account (operationId 'create_entity_api_account_post') has no matching function in the parsed code.
+- [tc-knowledge/learn-from-code] [unimplemented-endpoint] Spec endpoint DELETE /api/account/{entity_id} (operationId 'delete_entity_api_account__entity_id__delete') has no matching function in the parsed code.
+- [tc-knowledge/learn-from-code] [unimplemented-endpoint] Spec endpoint GET /api/account/{entity_id} (operationId 'get_entity_api_account__entity_id__get') has no matching function in the parsed code.
+- [tc-knowledge/learn-from-code] [unimplemented-endpoint] Spec endpoint PUT /api/account/{entity_id} (operationId 'update_entity_api_account__entity_id__put') has no matching function in the parsed code.
+- [tc-knowledge/learn-from-code] [unimplemented-endpoint] Spec endpoint GET /api/crawl (operationId 'list_entities_api_crawl_get') has no matching function in the parsed code.
+- [tc-knowledge/learn-from-code] [unimplemented-endpoint] Spec endpoint POST /api/crawl (operationId 'create_entity_api_crawl_post') has no matching function in the parsed code.
+- [tc-knowledge/learn-from-code] [unimplemented-endpoint] Spec endpoint DELETE /api/crawl/{entity_id} (operationId 'delete_entity_api_crawl__entity_id__delete') has no matching function in the parsed code.
+- [tc-knowledge/learn-from-code] [unimplemented-endpoint] Spec endpoint GET /api/crawl/{entity_id} (operationId 'get_entity_api_crawl__entity_id__get') has no matching function in the parsed code.
+- [tc-knowledge/learn-from-code] [unimplemented-endpoint] Spec endpoint PUT /api/crawl/{entity_id} (operationId 'update_entity_api_crawl__entity_id__put') has no matching function in the parsed code.
+- [tc-knowledge/learn-from-code] [unimplemented-endpoint] Spec endpoint GET /api/event (operationId 'list_entities_api_event_get') has no matching function in the parsed code.
+- [tc-knowledge/learn-from-code] [unimplemented-endpoint] Spec endpoint POST /api/event (operationId 'create_entity_api_event_post') has no matching function in the parsed code.
+- [tc-knowledge/learn-from-code] [unimplemented-endpoint] Spec endpoint DELETE /api/event/{entity_id} (operationId 'delete_entity_api_event__entity_id__delete') has no matching function in the parsed code.
+- [tc-knowledge/learn-from-code] [unimplemented-endpoint] Spec endpoint GET /api/event/{entity_id} (operationId 'get_entity_api_event__entity_id__get') has no matching function in the parsed code.
+- [tc-knowledge/learn-from-code] [unimplemented-endpoint] Spec endpoint PUT /api/event/{entity_id} (operationId 'update_entity_api_event__entity_id__put') has no matching function in the parsed code.
+- [tc-knowledge/learn-from-code] [unimplemented-endpoint] Spec endpoint GET /api/metadata (operationId 'get_entities_metadata_api_metadata_get') has no matching function in the parsed code.
+- [tc-knowledge/learn-from-code] [unimplemented-endpoint] Spec endpoint GET /api/profile (operationId 'list_entities_api_profile_get') has no matching function in the parsed code.
+- [tc-knowledge/learn-from-code] [unimplemented-endpoint] Spec endpoint POST /api/profile (operationId 'create_entity_api_profile_post') has no matching function in the parsed code.
+- [tc-knowledge/learn-from-code] [unimplemented-endpoint] Spec endpoint DELETE /api/profile/{entity_id} (operationId 'delete_entity_api_profile__entity_id__delete') has no matching function in the parsed code.
+- [tc-knowledge/learn-from-code] [unimplemented-endpoint] Spec endpoint GET /api/profile/{entity_id} (operationId 'get_entity_api_profile__entity_id__get') has no matching function in the parsed code.
+- [tc-knowledge/learn-from-code] [unimplemented-endpoint] Spec endpoint PUT /api/profile/{entity_id} (operationId 'update_entity_api_profile__entity_id__put') has no matching function in the parsed code.
+- [tc-knowledge/learn-from-code] [unimplemented-endpoint] Spec endpoint GET /api/tagaffinity (operationId 'list_entities_api_tagaffinity_get') has no matching function in the parsed code.
+- [tc-knowledge/learn-from-code] [unimplemented-endpoint] Spec endpoint POST /api/tagaffinity (operationId 'create_entity_api_tagaffinity_post') has no matching function in the parsed code.
+- [tc-knowledge/learn-from-code] [unimplemented-endpoint] Spec endpoint DELETE /api/tagaffinity/{entity_id} (operationId 'delete_entity_api_tagaffinity__entity_id__delete') has no matching function in the parsed code.
+- [tc-knowledge/learn-from-code] [unimplemented-endpoint] Spec endpoint GET /api/tagaffinity/{entity_id} (operationId 'get_entity_api_tagaffinity__entity_id__get') has no matching function in the parsed code.
+- [tc-knowledge/learn-from-code] [unimplemented-endpoint] Spec endpoint PUT /api/tagaffinity/{entity_id} (operationId 'update_entity_api_tagaffinity__entity_id__put') has no matching function in the parsed code.
+- [tc-knowledge/learn-from-code] [unimplemented-endpoint] Spec endpoint GET /api/url (operationId 'list_entities_api_url_get') has no matching function in the parsed code.
+- [tc-knowledge/learn-from-code] [unimplemented-endpoint] Spec endpoint POST /api/url (operationId 'create_entity_api_url_post') has no matching function in the parsed code.
+- [tc-knowledge/learn-from-code] [unimplemented-endpoint] Spec endpoint DELETE /api/url/{entity_id} (operationId 'delete_entity_api_url__entity_id__delete') has no matching function in the parsed code.
+- [tc-knowledge/learn-from-code] [unimplemented-endpoint] Spec endpoint GET /api/url/{entity_id} (operationId 'get_entity_api_url__entity_id__get') has no matching function in the parsed code.
+- [tc-knowledge/learn-from-code] [unimplemented-endpoint] Spec endpoint PUT /api/url/{entity_id} (operationId 'update_entity_api_url__entity_id__put') has no matching function in the parsed code.
+- [tc-knowledge/learn-from-code] [unimplemented-endpoint] Spec endpoint GET /api/user (operationId 'list_entities_api_user_get') has no matching function in the parsed code.
+- [tc-knowledge/learn-from-code] [unimplemented-endpoint] Spec endpoint POST /api/user (operationId 'create_entity_api_user_post') has no matching function in the parsed code.
+- [tc-knowledge/learn-from-code] [unimplemented-endpoint] Spec endpoint DELETE /api/user/{entity_id} (operationId 'delete_entity_api_user__entity_id__delete') has no matching function in the parsed code.
+- [tc-knowledge/learn-from-code] [unimplemented-endpoint] Spec endpoint GET /api/user/{entity_id} (operationId 'get_entity_api_user__entity_id__get') has no matching function in the parsed code.
+- [tc-knowledge/learn-from-code] [unimplemented-endpoint] Spec endpoint PUT /api/user/{entity_id} (operationId 'update_entity_api_user__entity_id__put') has no matching function in the parsed code.
+- [tc-knowledge/learn-from-code] [unimplemented-endpoint] Spec endpoint GET /api/userevent (operationId 'list_entities_api_userevent_get') has no matching function in the parsed code.
+- [tc-knowledge/learn-from-code] [unimplemented-endpoint] Spec endpoint POST /api/userevent (operationId 'create_entity_api_userevent_post') has no matching function in the parsed code.
+- [tc-knowledge/learn-from-code] [unimplemented-endpoint] Spec endpoint DELETE /api/userevent/{entity_id} (operationId 'delete_entity_api_userevent__entity_id__delete') has no matching function in the parsed code.
+- [tc-knowledge/learn-from-code] [unimplemented-endpoint] Spec endpoint GET /api/userevent/{entity_id} (operationId 'get_entity_api_userevent__entity_id__get') has no matching function in the parsed code.
+- [tc-knowledge/learn-from-code] [unimplemented-endpoint] Spec endpoint PUT /api/userevent/{entity_id} (operationId 'update_entity_api_userevent__entity_id__put') has no matching function in the parsed code.
+
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'setup_routers' in documents/uploaded/code/app/api.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'lifespan' in documents/uploaded/code/app/api.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'handle_exception_with_notifications' in documents/uploaded/code/app/api.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'handle_database_error_notifications' in documents/uploaded/code/app/api.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'handle_validation_error_notifications' in documents/uploaded/code/app/api.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'handle_request_validation_error_notifications' in documents/uploaded/code/app/api.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'handle_not_found_error_notifications' in documents/uploaded/code/app/api.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'handle_duplicate_error_notifications' in documents/uploaded/code/app/api.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'handle_generic_error_notifications' in documents/uploaded/code/app/api.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'database_error_handler' in documents/uploaded/code/app/api.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'validation_error_handler' in documents/uploaded/code/app/api.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'validation_exception_handler' in documents/uploaded/code/app/api.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'not_found_error_handler' in documents/uploaded/code/app/api.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'duplicate_error_handler' in documents/uploaded/code/app/api.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'unhandled_exception_handler' in documents/uploaded/code/app/api.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'read_root' in documents/uploaded/code/app/api.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'get_entities_metadata' in documents/uploaded/code/app/api.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'Config.initialize' in documents/uploaded/code/app/config.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'Config.validations' in documents/uploaded/code/app/config.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'DatabaseInterface.id_field' in documents/uploaded/code/app/db/base.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'DatabaseInterface.get_id' in documents/uploaded/code/app/db/base.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'DatabaseInterface.init' in documents/uploaded/code/app/db/base.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'DatabaseInterface.get_all' in documents/uploaded/code/app/db/base.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'DatabaseInterface.get_by_id' in documents/uploaded/code/app/db/base.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'DatabaseInterface.save_document' in documents/uploaded/code/app/db/base.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'DatabaseInterface.close' in documents/uploaded/code/app/db/base.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'DatabaseInterface.collection_exists' in documents/uploaded/code/app/db/base.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'DatabaseInterface.create_collection' in documents/uploaded/code/app/db/base.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'DatabaseInterface.delete_collection' in documents/uploaded/code/app/db/base.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'DatabaseInterface.delete_document' in documents/uploaded/code/app/db/base.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'DatabaseInterface.list_collections' in documents/uploaded/code/app/db/base.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'DatabaseInterface.list_indexes' in documents/uploaded/code/app/db/base.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'DatabaseInterface.delete_index' in documents/uploaded/code/app/db/base.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'ElasticsearchDatabase.id_field' in documents/uploaded/code/app/db/elasticsearch.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'ElasticsearchDatabase.get_id' in documents/uploaded/code/app/db/elasticsearch.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'ElasticsearchDatabase.init' in documents/uploaded/code/app/db/elasticsearch.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'ElasticsearchDatabase.get_all' in documents/uploaded/code/app/db/elasticsearch.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'ElasticsearchDatabase.get_by_id' in documents/uploaded/code/app/db/elasticsearch.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'ElasticsearchDatabase.save_document' in documents/uploaded/code/app/db/elasticsearch.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'ElasticsearchDatabase.close' in documents/uploaded/code/app/db/elasticsearch.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'ElasticsearchDatabase.collection_exists' in documents/uploaded/code/app/db/elasticsearch.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'ElasticsearchDatabase.create_collection' in documents/uploaded/code/app/db/elasticsearch.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'ElasticsearchDatabase.delete_collection' in documents/uploaded/code/app/db/elasticsearch.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'ElasticsearchDatabase.delete_document' in documents/uploaded/code/app/db/elasticsearch.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'ElasticsearchDatabase.list_collections' in documents/uploaded/code/app/db/elasticsearch.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'ElasticsearchDatabase.list_indexes' in documents/uploaded/code/app/db/elasticsearch.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'ElasticsearchDatabase.find_all' in documents/uploaded/code/app/db/elasticsearch.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'ElasticsearchDatabase.create_index' in documents/uploaded/code/app/db/elasticsearch.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'ElasticsearchDatabase.delete_index' in documents/uploaded/code/app/db/elasticsearch.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'ElasticsearchDatabase.exists' in documents/uploaded/code/app/db/elasticsearch.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'DatabaseFactory.initialize' in documents/uploaded/code/app/db/factory.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'DatabaseFactory.get_instance' in documents/uploaded/code/app/db/factory.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'DatabaseFactory.set_instance' in documents/uploaded/code/app/db/factory.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'DatabaseFactory.get_db_type' in documents/uploaded/code/app/db/factory.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'DatabaseFactory.close' in documents/uploaded/code/app/db/factory.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'DatabaseFactory.is_initialized' in documents/uploaded/code/app/db/factory.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'DatabaseFactory.get_id_field' in documents/uploaded/code/app/db/factory.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'DatabaseFactory.get_id' in documents/uploaded/code/app/db/factory.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'DatabaseFactory.get_all' in documents/uploaded/code/app/db/factory.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'DatabaseFactory.get_by_id' in documents/uploaded/code/app/db/factory.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'DatabaseFactory.save_document' in documents/uploaded/code/app/db/factory.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'DatabaseFactory.delete_document' in documents/uploaded/code/app/db/factory.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'DatabaseInitializer.initialize_database' in documents/uploaded/code/app/db/initializer.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'DatabaseInitializer.reset_database_indexes' in documents/uploaded/code/app/db/initializer.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'MongoDatabase.id_field' in documents/uploaded/code/app/db/mongodb.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'MongoDatabase.get_id' in documents/uploaded/code/app/db/mongodb.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'MongoDatabase.init' in documents/uploaded/code/app/db/mongodb.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'MongoDatabase.get_all' in documents/uploaded/code/app/db/mongodb.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'MongoDatabase.get_by_id' in documents/uploaded/code/app/db/mongodb.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'MongoDatabase.save_document' in documents/uploaded/code/app/db/mongodb.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'MongoDatabase.close' in documents/uploaded/code/app/db/mongodb.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'MongoDatabase.collection_exists' in documents/uploaded/code/app/db/mongodb.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'MongoDatabase.create_collection' in documents/uploaded/code/app/db/mongodb.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'MongoDatabase.delete_collection' in documents/uploaded/code/app/db/mongodb.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'MongoDatabase.delete_document' in documents/uploaded/code/app/db/mongodb.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'MongoDatabase.list_collections' in documents/uploaded/code/app/db/mongodb.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'MongoDatabase.list_indexes' in documents/uploaded/code/app/db/mongodb.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'MongoDatabase.find_all' in documents/uploaded/code/app/db/mongodb.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'MongoDatabase.validate_document' in documents/uploaded/code/app/db/mongodb.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'MongoDatabase.check_unique_constraints' in documents/uploaded/code/app/db/mongodb.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'MongoDatabase.create_index' in documents/uploaded/code/app/db/mongodb.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'MongoDatabase.delete_index' in documents/uploaded/code/app/db/mongodb.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'MongoDatabase.exists' in documents/uploaded/code/app/db/mongodb.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'ValidationFailure.to_dict' in documents/uploaded/code/app/errors.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'ValidationError.to_dict' in documents/uploaded/code/app/errors.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'NotFoundError.to_dict' in documents/uploaded/code/app/errors.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'DuplicateError.to_dict' in documents/uploaded/code/app/errors.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'DatabaseError.to_dict' in documents/uploaded/code/app/errors.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'setup_routers' in documents/uploaded/code/app/main.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'parse_args' in documents/uploaded/code/app/main.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'lifespan' in documents/uploaded/code/app/main.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'handle_exception_with_notifications' in documents/uploaded/code/app/main.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'handle_database_error_notifications' in documents/uploaded/code/app/main.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'handle_validation_error_notifications' in documents/uploaded/code/app/main.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'handle_request_validation_error_notifications' in documents/uploaded/code/app/main.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'handle_not_found_error_notifications' in documents/uploaded/code/app/main.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'handle_duplicate_error_notifications' in documents/uploaded/code/app/main.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'handle_generic_error_notifications' in documents/uploaded/code/app/main.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'database_error_handler' in documents/uploaded/code/app/main.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'validation_error_handler' in documents/uploaded/code/app/main.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'validation_exception_handler' in documents/uploaded/code/app/main.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'not_found_error_handler' in documents/uploaded/code/app/main.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'duplicate_error_handler' in documents/uploaded/code/app/main.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'unhandled_exception_handler' in documents/uploaded/code/app/main.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'read_root' in documents/uploaded/code/app/main.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'get_entities_metadata' in documents/uploaded/code/app/main.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'main' in documents/uploaded/code/app/main.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'Account.get_metadata' in documents/uploaded/code/app/models/account_model.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'Account.get_all' in documents/uploaded/code/app/models/account_model.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'Account.save' in documents/uploaded/code/app/models/account_model.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'Account.delete' in documents/uploaded/code/app/models/account_model.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'Crawl.get_metadata' in documents/uploaded/code/app/models/crawl_model.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'Crawl.get_all' in documents/uploaded/code/app/models/crawl_model.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'Crawl.save' in documents/uploaded/code/app/models/crawl_model.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'Crawl.delete' in documents/uploaded/code/app/models/crawl_model.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'Event.get_metadata' in documents/uploaded/code/app/models/event_model.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'Event.get_all' in documents/uploaded/code/app/models/event_model.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'Event.save' in documents/uploaded/code/app/models/event_model.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'Event.delete' in documents/uploaded/code/app/models/event_model.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'Profile.get_metadata' in documents/uploaded/code/app/models/profile_model.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'Profile.get_all' in documents/uploaded/code/app/models/profile_model.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'Profile.save' in documents/uploaded/code/app/models/profile_model.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'Profile.delete' in documents/uploaded/code/app/models/profile_model.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'TagAffinity.get_metadata' in documents/uploaded/code/app/models/tagaffinity_model.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'TagAffinity.get_all' in documents/uploaded/code/app/models/tagaffinity_model.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'TagAffinity.save' in documents/uploaded/code/app/models/tagaffinity_model.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'TagAffinity.delete' in documents/uploaded/code/app/models/tagaffinity_model.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'Url.get_metadata' in documents/uploaded/code/app/models/url_model.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'Url.get_all' in documents/uploaded/code/app/models/url_model.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'Url.save' in documents/uploaded/code/app/models/url_model.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'Url.delete' in documents/uploaded/code/app/models/url_model.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'User.get_metadata' in documents/uploaded/code/app/models/user_model.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'User.get_all' in documents/uploaded/code/app/models/user_model.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'User.save' in documents/uploaded/code/app/models/user_model.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'User.delete' in documents/uploaded/code/app/models/user_model.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'UserEvent.get_metadata' in documents/uploaded/code/app/models/userevent_model.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'UserEvent.get_all' in documents/uploaded/code/app/models/userevent_model.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'UserEvent.save' in documents/uploaded/code/app/models/userevent_model.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'UserEvent.delete' in documents/uploaded/code/app/models/userevent_model.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'NotificationDetail.add_detail' in documents/uploaded/code/app/notification.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'NotificationDetail.to_dict' in documents/uploaded/code/app/notification.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'SimpleNotificationCollection.add' in documents/uploaded/code/app/notification.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'SimpleNotificationCollection.info' in documents/uploaded/code/app/notification.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'SimpleNotificationCollection.warning' in documents/uploaded/code/app/notification.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'SimpleNotificationCollection.error' in documents/uploaded/code/app/notification.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'SimpleNotificationCollection.validation_error' in documents/uploaded/code/app/notification.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'SimpleNotificationCollection.database_error' in documents/uploaded/code/app/notification.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'SimpleNotificationCollection.has_errors' in documents/uploaded/code/app/notification.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'SimpleNotificationCollection.has_warnings' in documents/uploaded/code/app/notification.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'SimpleNotificationCollection.get_summary' in documents/uploaded/code/app/notification.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'SimpleNotificationCollection.get_primary_message' in documents/uploaded/code/app/notification.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'SimpleNotificationCollection.to_response' in documents/uploaded/code/app/notification.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'SimpleNotificationCollection.to_entity_grouped_response' in documents/uploaded/code/app/notification.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'start_notifications' in documents/uploaded/code/app/notification.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'get_notifications' in documents/uploaded/code/app/notification.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'end_notifications' in documents/uploaded/code/app/notification.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'notify_success' in documents/uploaded/code/app/notification.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'notify_info' in documents/uploaded/code/app/notification.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'notify_warning' in documents/uploaded/code/app/notification.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'notify_error' in documents/uploaded/code/app/notification.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'notify_validation_error' in documents/uploaded/code/app/notification.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'notify_database_error' in documents/uploaded/code/app/notification.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'add_view_data' in documents/uploaded/code/app/routers/endpoint_handlers.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'list_entities_handler' in documents/uploaded/code/app/routers/endpoint_handlers.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'get_entity_handler' in documents/uploaded/code/app/routers/endpoint_handlers.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'create_entity_handler' in documents/uploaded/code/app/routers/endpoint_handlers.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'update_entity_handler' in documents/uploaded/code/app/routers/endpoint_handlers.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'delete_entity_handler' in documents/uploaded/code/app/routers/endpoint_handlers.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'create_response_models' in documents/uploaded/code/app/routers/router.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'SimpleDynamicRouterFactory.create_entity_router' in documents/uploaded/code/app/routers/router.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'SimpleDynamicRouterFactory.create_all_routers' in documents/uploaded/code/app/routers/router.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'get_all_dynamic_routers' in documents/uploaded/code/app/routers/router.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'get_entity_names' in documents/uploaded/code/app/routers/router_factory.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'ModelImportCache.get_model_class' in documents/uploaded/code/app/routers/router_factory.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'ModelImportCache.get_create_class' in documents/uploaded/code/app/routers/router_factory.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'ModelImportCache.get_update_class' in documents/uploaded/code/app/routers/router_factory.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'ModelImportCache.clear_cache' in documents/uploaded/code/app/routers/router_factory.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'BaseAuth.authenticate' in documents/uploaded/code/app/services/auth/base_router.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'BaseAuth.login' in documents/uploaded/code/app/services/auth/base_router.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'BaseAuth.logout' in documents/uploaded/code/app/services/auth/base_router.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'BaseAuth.refresh' in documents/uploaded/code/app/services/auth/base_router.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'BaseCookieStore.set_session' in documents/uploaded/code/app/services/auth/base_router.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'BaseCookieStore.get_session' in documents/uploaded/code/app/services/auth/base_router.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'BaseCookieStore.delete_session' in documents/uploaded/code/app/services/auth/base_router.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'BaseCookieStore.renew_session' in documents/uploaded/code/app/services/auth/base_router.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'RedisCookieStore.connect' in documents/uploaded/code/app/services/auth/cookies/redis_provider.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'RedisCookieStore.set_session' in documents/uploaded/code/app/services/auth/cookies/redis_provider.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'RedisCookieStore.get_session' in documents/uploaded/code/app/services/auth/cookies/redis_provider.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'RedisCookieStore.delete_session' in documents/uploaded/code/app/services/auth/cookies/redis_provider.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'RedisCookieStore.renew_session' in documents/uploaded/code/app/services/auth/cookies/redis_provider.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'CookiesAuth.initialize' in documents/uploaded/code/app/services/auth/cookies/redis_provider.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'CookiesAuth.authenticate' in documents/uploaded/code/app/services/auth/cookies/redis_provider.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'CookiesAuth.login' in documents/uploaded/code/app/services/auth/cookies/redis_provider.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'CookiesAuth.logout' in documents/uploaded/code/app/services/auth/cookies/redis_provider.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'CookiesAuth.refresh' in documents/uploaded/code/app/services/auth/cookies/redis_provider.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'expose_endpoint' in documents/uploaded/code/app/services/framework/decorators.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'expose_response' in documents/uploaded/code/app/services/framework/decorators.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'wrap_response' in documents/uploaded/code/app/services/redis_user.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'login_endpoint' in documents/uploaded/code/app/services/redis_user.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'logout_endpoint' in documents/uploaded/code/app/services/redis_user.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'refresh_endpoint' in documents/uploaded/code/app/services/redis_user.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'get_user_metadata' in documents/uploaded/code/app/services/redis_user.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'init_router' in documents/uploaded/code/app/services/redis_user.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'load_settings' in documents/uploaded/code/app/utils.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'deep_merge_dicts' in documents/uploaded/code/app/utils.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'get_metadata' in documents/uploaded/code/app/utils.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'format_datetime' in documents/uploaded/code/app/utils.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'parse_datetime' in documents/uploaded/code/app/utils.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'validate_id' in documents/uploaded/code/app/utils.py is not referenced by any test.
+- [tc-knowledge/learn-from-tests] [untested-function] Public function 'sanitize_field_name' in documents/uploaded/code/app/utils.py is not referenced by any test.
+
+- [tc-knowledge/learn-from-docs] Bolded term 'Crawls' is used in prose but is not defined in any glossary or definition list.
+- [tc-knowledge/learn-from-docs] Bolded term 'Events' is used in prose but is not defined in any glossary or definition list.
+- [tc-knowledge/learn-from-docs] Bolded term 'Inheritance' is used in prose but is not defined in any glossary or definition list.
+- [tc-knowledge/learn-from-docs] Bolded term 'Models' is used in prose but is not defined in any glossary or definition list.
+- [tc-knowledge/learn-from-docs] Bolded term 'Relationships' is used in prose but is not defined in any glossary or definition list.
+- [tc-knowledge/learn-from-docs] Bolded term 'Routers' is used in prose but is not defined in any glossary or definition list.
+- [tc-knowledge/learn-from-docs] Bolded term 'URLs' is used in prose but is not defined in any glossary or definition list.
+- [tc-knowledge/learn-from-docs] Bolded term 'Users' is used in prose but is not defined in any glossary or definition list.
+- [tc-knowledge/learn-from-docs] Bolded term 'Validation' is used in prose but is not defined in any glossary or definition list.
+
+- [tc-explore/explore-review] [exploration-review] charter-coverage-shortfall: acceptance criterion 'At least one anomaly per universal category is documented or explained away.' is unobserved by this session.
+
+- [tc-bdd/bdd-review-profile-sharing-and-editing-across-an-account-is-currently-undefined-and-shall] [bdd-review] conjunction-overload: scenario 'Reproduce unexpected-state on http://localhost:5500/api/profile' chains multiple behaviors in one step; split into atomic steps.
+- [tc-bdd/bdd-review-profile-sharing-and-editing-across-an-account-is-currently-undefined-and-shall] [bdd-review] conjunction-overload: scenario 'Reproduce unexpected-state on http://localhost:5500/api/crawl' chains multiple behaviors in one step; split into atomic steps.
+- [tc-bdd/bdd-review-profile-sharing-and-editing-across-an-account-is-currently-undefined-and-shall] [bdd-review] conjunction-overload: scenario 'Follow-up exploration to fully cover acceptance criterion #1: 'Every flow under 'Untested entity CRUD and relationship integrity' completes the'' chains multiple behaviors in one step; split into atomic steps.
+- [tc-bdd/bdd-review-profile-sharing-and-editing-across-an-account-is-currently-undefined-and-shall] [bdd-review] conjunction-overload: scenario 'Follow-up exploration to fully cover acceptance criterion #3: 'At least one anomaly per universal category is documented or explained away.'' chains multiple behaviors in one step; split into atomic steps.
+- [tc-bdd/bdd-review-profile-sharing-and-editing-across-an-account-is-currently-undefined-and-shall] [bdd-review] conjunction-overload: scenario 'Happy path: POST /api/profile returns 200' chains multiple behaviors in one step; split into atomic steps.
+- [tc-bdd/bdd-review-profile-sharing-and-editing-across-an-account-is-currently-undefined-and-shall] [bdd-review] conjunction-overload: scenario 'Happy path: POST /api/crawl returns 200' chains multiple behaviors in one step; split into atomic steps.
+- [tc-bdd/bdd-review-profile-sharing-and-editing-across-an-account-is-currently-undefined-and-shall] [bdd-review] conjunction-overload: scenario 'Happy path: DELETE /api/profile returns 200' chains multiple behaviors in one step; split into atomic steps.

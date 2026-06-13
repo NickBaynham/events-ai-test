@@ -43,3 +43,5 @@ apps/web/playwright-report/
 apps/web/test-results/
 # Derived SQLite index (rebuildable from the workspace)
 .test-commander/.web/
+# Transient Playwright MCP exploration output (screenshots/snapshots/logs)
+.playwright-mcp/

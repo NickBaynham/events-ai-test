@@ -1,0 +1,94 @@
+[
+  {
+    "event_type": "page_load",
+    "timestamp": "2026-06-13T01:40:00Z",
+    "page_url": "http://localhost:4200/entity/Crawl",
+    "action": "open entity views for the six untested entities",
+    "result": "200 entity management views render"
+  },
+  {
+    "event_type": "screenshot",
+    "timestamp": "2026-06-13T01:40:01Z",
+    "page_url": "http://localhost:4200/entity/Crawl",
+    "screenshot_id": "EV-301-relationship-integrity",
+    "caption": "Crawl entity view; base for relationship-integrity and operation-scope probes across Event, Profile, TagAffinity, UserEvent, Crawl."
+  },
+  {
+    "event_type": "network_request",
+    "timestamp": "2026-06-13T01:40:05Z",
+    "page_url": "http://localhost:5500/api/event",
+    "method": "POST",
+    "path": "/api/event",
+    "status": 422,
+    "result": "422 Invalid cost / recurrence enum / url regex enforced for Event"
+  },
+  {
+    "event_type": "network_request",
+    "timestamp": "2026-06-13T01:40:06Z",
+    "page_url": "http://localhost:5500/api/tagaffinity",
+    "method": "POST",
+    "path": "/api/tagaffinity",
+    "status": 422,
+    "result": "422 Invalid affinity: must be within -100..100 enforced for TagAffinity"
+  },
+  {
+    "event_type": "network_request",
+    "timestamp": "2026-06-13T01:40:07Z",
+    "page_url": "http://localhost:5500/api/userevent",
+    "method": "POST",
+    "path": "/api/userevent",
+    "status": 422,
+    "result": "422 Invalid rating: must be within 1..5 enforced for UserEvent"
+  },
+  {
+    "event_type": "network_request",
+    "timestamp": "2026-06-13T01:40:12Z",
+    "page_url": "http://localhost:5500/api/profile",
+    "method": "POST",
+    "path": "/api/profile",
+    "status": 200,
+    "result": "200 created Profile referencing userId 000000000000000000000000 (no such user)"
+  },
+  {
+    "event_type": "anomaly",
+    "timestamp": "2026-06-13T01:40:13Z",
+    "page_url": "http://localhost:5500/api/profile",
+    "anomaly": {
+      "category": "unexpected-state",
+      "severity": "high",
+      "page_url": "http://localhost:5500/api/profile",
+      "reproduction": "POST /api/profile with userId='000000000000000000000000' (a well-formed ObjectId for a non-existent user) returns 200 and creates the record. POST /api/userevent with both userId and eventId set to the same non-existent ObjectId likewise returns 200. Referential integrity is not enforced: required ObjectId relationships (Profile.userId, TagAffinity.profileId, UserEvent.userId/eventId, Crawl.urlId) accept dangling references to non-existent parents, producing orphan records.",
+      "screenshot_id": "EV-301-relationship-integrity"
+    }
+  },
+  {
+    "event_type": "network_request",
+    "timestamp": "2026-06-13T01:40:18Z",
+    "page_url": "http://localhost:5500/api/crawl",
+    "method": "POST",
+    "path": "/api/crawl",
+    "status": 200,
+    "result": "200 created a Crawl although Crawl operations are declared 'rd' (read/delete, no create)"
+  },
+  {
+    "event_type": "anomaly",
+    "timestamp": "2026-06-13T01:40:19Z",
+    "page_url": "http://localhost:5500/api/crawl",
+    "anomaly": {
+      "category": "unexpected-state",
+      "severity": "medium",
+      "page_url": "http://localhost:5500/api/crawl",
+      "reproduction": "POST /api/crawl returns 200 and creates a record even though the metadata declares Crawl operations 'rd' (read/delete only, no create/update). This confirms the operation-scope gap first seen on User (DELETE despite 'rcu'): the generated router exposes full CRUD on every entity regardless of the declared operation set.",
+      "screenshot_id": "EV-301-relationship-integrity"
+    }
+  },
+  {
+    "event_type": "network_request",
+    "timestamp": "2026-06-13T01:40:25Z",
+    "page_url": "http://localhost:5500/api/profile",
+    "method": "DELETE",
+    "path": "/api/profile",
+    "status": 200,
+    "result": "200 all three probe-created records (profile, userevent, crawl) deleted; entity counts restored to baseline"
+  }
+]

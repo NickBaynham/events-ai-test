@@ -1,0 +1,8 @@
+# Managed by the tc-evidence indexer (/tc:run). Videos and traces can
+# be large, so they are git-ignored by default. To version them, enable
+# git-lfs (see the tc-run evidence-management methodology) and delete
+# the matching lines below.
+videos/*
+!videos/README.md
+traces/*
+!traces/README.md

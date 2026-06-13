@@ -1,0 +1,263 @@
+{
+  "generated": "2026-06-13T02:00:00+00:00",
+  "mode": "all",
+  "results": [
+    {
+      "attachments": [],
+      "candidate": "CS-900-014",
+      "error": "AssertionError: create on rd-only Crawl should be 405, got 200\nassert 200 == 405",
+      "requirement": "REQ-007",
+      "retries": 0,
+      "scenario": "test_create_refused_for_read_delete_entity",
+      "spec": "automation/test_events_confirmed_findings.py",
+      "status": "failed",
+      "tags": [
+        "@req:REQ-007",
+        "@cs:CS-900-014",
+        "@regression",
+        "@defect"
+      ]
+    },
+    {
+      "attachments": [],
+      "candidate": "CS-900-001",
+      "error": null,
+      "requirement": "REQ-009",
+      "retries": 0,
+      "scenario": "test_user_field_constraints_rejected[netWorth-20000000-less than or equal to 10000000]",
+      "spec": "automation/test_events_confirmed_findings.py",
+      "status": "passed",
+      "tags": [
+        "@req:REQ-009",
+        "@cs:CS-900-001",
+        "@smoke",
+        "@passing"
+      ]
+    },
+    {
+      "attachments": [],
+      "candidate": "CS-900-002",
+      "error": null,
+      "requirement": "REQ-009",
+      "retries": 0,
+      "scenario": "test_user_field_constraints_rejected[netWorth--5-greater than or equal to 0]",
+      "spec": "automation/test_events_confirmed_findings.py",
+      "status": "passed",
+      "tags": [
+        "@req:REQ-009",
+        "@cs:CS-900-002",
+        "@smoke",
+        "@passing"
+      ]
+    },
+    {
+      "attachments": [],
+      "candidate": "CS-900-003",
+      "error": null,
+      "requirement": "REQ-009",
+      "retries": 0,
+      "scenario": "test_user_field_constraints_rejected[gender-purple-'male', 'female' or 'other']",
+      "spec": "automation/test_events_confirmed_findings.py",
+      "status": "passed",
+      "tags": [
+        "@req:REQ-009",
+        "@cs:CS-900-003",
+        "@smoke",
+        "@passing"
+      ]
+    },
+    {
+      "attachments": [],
+      "candidate": "CS-900-004",
+      "error": null,
+      "requirement": "REQ-009",
+      "retries": 0,
+      "scenario": "test_user_field_constraints_rejected[username-ab-at least 3 characters]",
+      "spec": "automation/test_events_confirmed_findings.py",
+      "status": "passed",
+      "tags": [
+        "@req:REQ-009",
+        "@cs:CS-900-004",
+        "@smoke",
+        "@passing"
+      ]
+    },
+    {
+      "attachments": [],
+      "candidate": "CS-900-005",
+      "error": null,
+      "requirement": "REQ-009",
+      "retries": 0,
+      "scenario": "test_user_field_constraints_rejected[email-notanemail-match pattern]",
+      "spec": "automation/test_events_confirmed_findings.py",
+      "status": "passed",
+      "tags": [
+        "@req:REQ-009",
+        "@cs:CS-900-005",
+        "@smoke",
+        "@passing"
+      ]
+    },
+    {
+      "attachments": [],
+      "candidate": "CS-900-006",
+      "error": null,
+      "requirement": "REQ-009",
+      "retries": 0,
+      "scenario": "test_user_field_constraints_rejected[password-short-at least 8 characters]",
+      "spec": "automation/test_events_confirmed_findings.py",
+      "status": "passed",
+      "tags": [
+        "@req:REQ-009",
+        "@cs:CS-900-006",
+        "@smoke",
+        "@passing"
+      ]
+    },
+    {
+      "attachments": [],
+      "candidate": "CS-900-011",
+      "error": "AssertionError: duplicate username should be 409, got 200\nassert 200 == 409",
+      "requirement": "REQ-009",
+      "retries": 0,
+      "scenario": "test_duplicate_username_rejected",
+      "spec": "automation/test_events_confirmed_findings.py",
+      "status": "failed",
+      "tags": [
+        "@req:REQ-009",
+        "@cs:CS-900-011",
+        "@regression",
+        "@defect"
+      ]
+    },
+    {
+      "attachments": [],
+      "candidate": "CS-900-015",
+      "error": "AssertionError: 50 user records expose a password field\nassert not [{'accountId': '6871326a0e46574d4becf423', 'createdAt': '2025-07-11T15:54:58.830000', 'dob': None, 'email': 'bob.evene...': '6871326a0e46574d4becf423', 'createdAt': '2025-07-11T16:12:42.577000', 'dob': None, 'email': 'zzz@m.com', ...",
+      "requirement": "REQ-013",
+      "retries": 0,
+      "scenario": "test_user_response_excludes_password",
+      "spec": "automation/test_events_confirmed_findings.py",
+      "status": "failed",
+      "tags": [
+        "@req:REQ-013",
+        "@cs:CS-900-015",
+        "@regression",
+        "@defect"
+      ]
+    },
+    {
+      "attachments": [],
+      "candidate": "CS-900-012",
+      "error": "AssertionError: dangling userId should be 422, got 200\nassert 200 == 422",
+      "requirement": "REQ-016",
+      "retries": 0,
+      "scenario": "test_profile_with_missing_user_rejected",
+      "spec": "automation/test_events_confirmed_findings.py",
+      "status": "failed",
+      "tags": [
+        "@req:REQ-016",
+        "@cs:CS-900-012",
+        "@regression",
+        "@defect"
+      ]
+    },
+    {
+      "attachments": [],
+      "candidate": "CS-900-013",
+      "error": "AssertionError: dangling refs should be 422, got 200\nassert 200 == 422",
+      "requirement": "REQ-016",
+      "retries": 0,
+      "scenario": "test_userevent_with_missing_refs_rejected",
+      "spec": "automation/test_events_confirmed_findings.py",
+      "status": "failed",
+      "tags": [
+        "@req:REQ-016",
+        "@cs:CS-900-013",
+        "@regression",
+        "@defect"
+      ]
+    },
+    {
+      "attachments": [],
+      "candidate": "CS-900-007",
+      "error": null,
+      "requirement": "REQ-018",
+      "retries": 0,
+      "scenario": "test_related_entity_range_constraints_rejected[tagaffinity-<lambda>-affinity>100]",
+      "spec": "automation/test_events_confirmed_findings.py",
+      "status": "passed",
+      "tags": [
+        "@req:REQ-018",
+        "@cs:CS-900-007",
+        "@smoke",
+        "@passing"
+      ]
+    },
+    {
+      "attachments": [],
+      "candidate": "CS-900-008",
+      "error": null,
+      "requirement": "REQ-018",
+      "retries": 0,
+      "scenario": "test_related_entity_range_constraints_rejected[tagaffinity-<lambda>-affinity<-100]",
+      "spec": "automation/test_events_confirmed_findings.py",
+      "status": "passed",
+      "tags": [
+        "@req:REQ-018",
+        "@cs:CS-900-008",
+        "@smoke",
+        "@passing"
+      ]
+    },
+    {
+      "attachments": [],
+      "candidate": "CS-900-009",
+      "error": null,
+      "requirement": "REQ-018",
+      "retries": 0,
+      "scenario": "test_related_entity_range_constraints_rejected[userevent-<lambda>-rating>5]",
+      "spec": "automation/test_events_confirmed_findings.py",
+      "status": "passed",
+      "tags": [
+        "@req:REQ-018",
+        "@cs:CS-900-009",
+        "@smoke",
+        "@passing"
+      ]
+    },
+    {
+      "attachments": [],
+      "candidate": "CS-900-010",
+      "error": null,
+      "requirement": "REQ-018",
+      "retries": 0,
+      "scenario": "test_related_entity_range_constraints_rejected[event-<lambda>-cost<0]",
+      "spec": "automation/test_events_confirmed_findings.py",
+      "status": "passed",
+      "tags": [
+        "@req:REQ-018",
+        "@cs:CS-900-010",
+        "@smoke",
+        "@passing"
+      ]
+    },
+    {
+      "attachments": [],
+      "candidate": "CS-900-016",
+      "error": "AssertionError: unauthenticated read should be 401, got 200\nassert 200 == 401",
+      "requirement": "REQ-027",
+      "retries": 0,
+      "scenario": "test_reads_require_authentication",
+      "spec": "automation/test_events_confirmed_findings.py",
+      "status": "failed",
+      "tags": [
+        "@req:REQ-027",
+        "@cs:CS-900-016",
+        "@regression",
+        "@defect"
+      ]
+    }
+  ],
+  "run_id": "RUN-20260613-020000"
+}

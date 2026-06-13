@@ -1,0 +1,85 @@
+[
+  {
+    "event_type": "page_load",
+    "timestamp": "2026-06-13T01:19:24Z",
+    "page_url": "http://localhost:4200/",
+    "action": "load Events Management frontend",
+    "result": "200 Events Dashboard rendered with no login/authentication gate"
+  },
+  {
+    "event_type": "screenshot",
+    "timestamp": "2026-06-13T01:19:25Z",
+    "page_url": "http://localhost:4200/",
+    "screenshot_id": "EV-101-dashboard-no-login",
+    "caption": "Events Dashboard loads directly with management cards for all 8 entities; no login screen or auth challenge."
+  },
+  {
+    "event_type": "anomaly",
+    "timestamp": "2026-06-13T01:19:26Z",
+    "page_url": "http://localhost:4200/",
+    "anomaly": {
+      "category": "auth-mismatch",
+      "severity": "high",
+      "page_url": "http://localhost:4200/",
+      "reproduction": "Navigating to http://localhost:4200/ renders the full admin dashboard (Accounts, Users, Profiles, Events, etc.) with no login gate. No authentication is required to reach any management surface, contradicting REQ-027 (verify token on every request).",
+      "screenshot_id": "EV-101-dashboard-no-login"
+    }
+  },
+  {
+    "event_type": "click",
+    "timestamp": "2026-06-13T01:20:36Z",
+    "page_url": "http://localhost:4200/",
+    "selector": "button: Manage Users",
+    "action": "click Manage Users",
+    "result": "navigated to /entity/User"
+  },
+  {
+    "event_type": "network_request",
+    "timestamp": "2026-06-13T01:20:37Z",
+    "page_url": "http://localhost:4200/entity/User",
+    "method": "GET",
+    "path": "/api/user",
+    "status": 200,
+    "result": "200 returned 470 user records directly from http://localhost:5500 with no Authorization header"
+  },
+  {
+    "event_type": "screenshot",
+    "timestamp": "2026-06-13T01:20:38Z",
+    "page_url": "http://localhost:4200/entity/User",
+    "screenshot_id": "EV-102-user-password-field",
+    "caption": "User list rendered. The /api/user response body includes a password field for every record; evidence body saved at .test-commander/evidence/CH-001-user-response.json."
+  },
+  {
+    "event_type": "anomaly",
+    "timestamp": "2026-06-13T01:20:39Z",
+    "page_url": "http://localhost:4200/entity/User",
+    "anomaly": {
+      "category": "auth-mismatch",
+      "severity": "high",
+      "page_url": "http://localhost:5500/api/user",
+      "reproduction": "GET /api/user (200, unauthenticated) serializes a password field for all 470 users. The UI does not display the column, but the field is present in the response body, so any client/proxy/log captures it. REQ-013 requires the password never be returned in any response; it must be excluded from serialization server-side, not merely hidden client-side.",
+      "screenshot_id": "EV-102-user-password-field"
+    }
+  },
+  {
+    "event_type": "anomaly",
+    "timestamp": "2026-06-13T01:20:40Z",
+    "page_url": "http://localhost:5500/api/user",
+    "anomaly": {
+      "category": "unexpected-state",
+      "severity": "medium",
+      "page_url": "http://localhost:5500/api/user",
+      "reproduction": "The masked password value is 50,193 characters of zeros per record. Across 470 user records the single /api/user response approaches ~20MB of payload that is entirely masking filler, a performance and bandwidth defect introduced by the masking strategy.",
+      "screenshot_id": "EV-102-user-password-field"
+    }
+  },
+  {
+    "event_type": "network_request",
+    "timestamp": "2026-06-13T01:20:42Z",
+    "page_url": "http://localhost:4200/entity/User",
+    "method": "GET",
+    "path": "/api/metadata",
+    "status": 200,
+    "result": "200 full data model returned unauthenticated"
+  }
+]

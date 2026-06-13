@@ -1,0 +1,121 @@
+[
+  {
+    "event_type": "page_load",
+    "timestamp": "2026-06-13T01:30:00Z",
+    "page_url": "http://localhost:4200/entity/User",
+    "action": "open User management view",
+    "result": "200 user list rendered (470 records)"
+  },
+  {
+    "event_type": "screenshot",
+    "timestamp": "2026-06-13T01:30:01Z",
+    "page_url": "http://localhost:4200/entity/User",
+    "screenshot_id": "EV-201-user-validation",
+    "caption": "User entity view used as the base for live field-validation probes against /api/user."
+  },
+  {
+    "event_type": "network_request",
+    "timestamp": "2026-06-13T01:30:05Z",
+    "page_url": "http://localhost:5500/api/user",
+    "method": "POST",
+    "path": "/api/user",
+    "status": 422,
+    "result": "422 Invalid netWorth: Input should be less than or equal to 10000000 (boundary enforced)"
+  },
+  {
+    "event_type": "network_request",
+    "timestamp": "2026-06-13T01:30:06Z",
+    "page_url": "http://localhost:5500/api/user",
+    "method": "POST",
+    "path": "/api/user",
+    "status": 422,
+    "result": "422 Invalid netWorth: Input should be greater than or equal to 0 (boundary enforced)"
+  },
+  {
+    "event_type": "network_request",
+    "timestamp": "2026-06-13T01:30:07Z",
+    "page_url": "http://localhost:5500/api/user",
+    "method": "POST",
+    "path": "/api/user",
+    "status": 422,
+    "result": "422 Invalid gender: Input should be 'male', 'female' or 'other' (enum enforced)"
+  },
+  {
+    "event_type": "network_request",
+    "timestamp": "2026-06-13T01:30:08Z",
+    "page_url": "http://localhost:5500/api/user",
+    "method": "POST",
+    "path": "/api/user",
+    "status": 422,
+    "result": "422 Invalid username: String should have at least 3 / at most 50 characters (length enforced)"
+  },
+  {
+    "event_type": "network_request",
+    "timestamp": "2026-06-13T01:30:09Z",
+    "page_url": "http://localhost:5500/api/user",
+    "method": "POST",
+    "path": "/api/user",
+    "status": 422,
+    "result": "422 Invalid email: String should match pattern (regex enforced)"
+  },
+  {
+    "event_type": "network_request",
+    "timestamp": "2026-06-13T01:30:10Z",
+    "page_url": "http://localhost:5500/api/user",
+    "method": "POST",
+    "path": "/api/user",
+    "status": 422,
+    "result": "422 Invalid password: String should have at least 8 characters (min length enforced)"
+  },
+  {
+    "event_type": "network_request",
+    "timestamp": "2026-06-13T01:30:11Z",
+    "page_url": "http://localhost:5500/api/user",
+    "method": "POST",
+    "path": "/api/user",
+    "status": 422,
+    "result": "422 Invalid email: Field required (required field enforced)"
+  },
+  {
+    "event_type": "network_request",
+    "timestamp": "2026-06-13T01:30:15Z",
+    "page_url": "http://localhost:5500/api/user",
+    "method": "POST",
+    "path": "/api/user",
+    "status": 200,
+    "result": "200 created a SECOND user with an already-existing username; uniqueness not enforced"
+  },
+  {
+    "event_type": "anomaly",
+    "timestamp": "2026-06-13T01:30:16Z",
+    "page_url": "http://localhost:5500/api/user",
+    "anomaly": {
+      "category": "unexpected-state",
+      "severity": "high",
+      "page_url": "http://localhost:5500/api/user",
+      "reproduction": "POST /api/user with a username that already exists (everything else valid) returns 200 and creates a second record with the duplicate username. After the call two users share username 'bob----...!'. The metadata declares User uniques [['username'],['email']] and REQ-009 requires single-field uniqueness, but uniqueness is not enforced on create. Field-level validation (length/enum/regex/range/required) is correctly enforced; only the uniqueness constraint is missing.",
+      "screenshot_id": "EV-201-user-validation"
+    }
+  },
+  {
+    "event_type": "network_request",
+    "timestamp": "2026-06-13T01:30:20Z",
+    "page_url": "http://localhost:5500/api/user",
+    "method": "DELETE",
+    "path": "/api/user",
+    "status": 200,
+    "result": "200 DELETE succeeded despite metadata operations 'rcu' (no delete declared)"
+  },
+  {
+    "event_type": "anomaly",
+    "timestamp": "2026-06-13T01:30:21Z",
+    "page_url": "http://localhost:5500/api/user",
+    "anomaly": {
+      "category": "unexpected-state",
+      "severity": "medium",
+      "page_url": "http://localhost:5500/api/user",
+      "reproduction": "DELETE /api/user/{id} returns 200 and removes the record, but the metadata declares User operations 'rcu' (read/create/update, no delete). The declared operation/capability set is not enforced by the generated router, so a delete that the model says is unsupported still succeeds.",
+      "screenshot_id": "EV-201-user-validation"
+    }
+  }
+]
