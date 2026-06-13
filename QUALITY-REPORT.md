@@ -71,7 +71,8 @@ A full requirements-to-evidence pipeline was executed:
 | BDD features (generated) | 29 | traceability scaffolds |
 | Curated BDD feature | 1 | 10 behavior-level scenarios for the confirmed findings |
 | Exploration charters / sessions | 3 / 3 | live, evidence-backed |
-| Automated tests (runnable) | 16 | 10 pass, 6 fail |
+| Automated API tests (runnable) | 16 | 10 pass, 6 fail (`automation/`) |
+| Automated UI tests (runnable) | 41 | all pass; Playwright across all 8 entities (`ui-tests/`) |
 | Requirements with automated coverage | 6 | REQ-007, 009, 013, 016, 018, 027 |
 | TS scaffold specs | 29 | structure/traceability only, not runnable |
 
@@ -174,7 +175,8 @@ the generator/model layer, rather than six independent fixes, addresses most of 
 | --- | --- |
 | Machine fact sheet | `.test-commander/quality-report/current-quality-report.md` |
 | Defect handoff | `DEFECT-HANDOFF.md` |
-| Automated suite | `automation/` |
+| Automated API suite | `automation/` |
+| Automated UI suite | `ui-tests/` (Playwright, all 8 entities, full CRUD) |
 | Run record | `.test-commander/runs/RUN-20260613-020000/` |
 | Exploration sessions | `.test-commander/sessions/SESS-20260613-079/090/100.md` |
 | Screenshots / response bodies | `.test-commander/evidence/` |

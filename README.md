@@ -12,6 +12,7 @@ Test Commander source.
 | [`QUALITY-REPORT.md`](QUALITY-REPORT.md) | Comprehensive quality report: verdict, scope, coverage, results by area, defects, recommendations. |
 | [`DEFECT-HANDOFF.md`](DEFECT-HANDOFF.md) | Developer-ready reproduction and remediation for each confirmed defect. |
 | `automation/` | Runnable PyTest API regression suite (standard library only, no dependencies). |
+| `ui-tests/` | Runnable Playwright UI suite (41 tests) across all eight entities — full CRUD plus validation. See [`ui-tests/README.md`](ui-tests/README.md). |
 | `tests/` | Generated Playwright/TypeScript scaffolds — a traceability skeleton, not runnable as-is. |
 | `.test-commander/` | The Test Commander workspace: product knowledge, requirements, exploration charters and sessions, BDD, run records, and evidence. |
 
