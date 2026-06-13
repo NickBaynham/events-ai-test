@@ -1,6 +1,6 @@
 # Current Quality Report
 
-- Generated: 2026-06-13T02:05:00+00:00 (injected clock)
+- Generated: 2026-06-13T03:00:00+00:00 (injected clock)
 
 ## How to read this report
 
@@ -72,7 +72,7 @@ _[review] resolve the open questions that block release._
 
 ## Automation health [fact]
 
-_No automation review recorded._
+See `automation-plan/review-summary.md`.
 
 ## Flaky tests [fact]
 
@@ -84,7 +84,7 @@ _No evidence recorded._
 
 ## Traceability summary [fact]
 
-_Traceability map not yet generated._
+See `traceability/test-map.md` for the requirement -> result chain.
 
 ## Recommendations [interpretation]
 
