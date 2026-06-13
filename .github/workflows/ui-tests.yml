@@ -1,0 +1,85 @@
+name: UI Tests
+
+# The Playwright UI suite under ui-tests/ exercises the live events stack
+# (MongoDB + FastAPI :5500 + Angular :4200). That application lives in a separate
+# repository with no public deployment, so a stock GitHub runner cannot bring it
+# up. This workflow therefore has two jobs:
+#
+#   verify  - runs on every push/PR. Type-checks the suite and collects all tests
+#             without executing them. No running app required; always meaningful.
+#   e2e     - opt-in (Run workflow / workflow_dispatch). Runs the full suite
+#             against a reachable events stack. Point it at a self-hosted runner
+#             where `make run` is up, or at a deployed environment via the inputs.
+
+on:
+  push:
+    paths:
+      - "ui-tests/**"
+      - ".github/workflows/ui-tests.yml"
+  pull_request:
+    paths:
+      - "ui-tests/**"
+      - ".github/workflows/ui-tests.yml"
+  workflow_dispatch:
+    inputs:
+      ui_base_url:
+        description: "Frontend (Angular) base URL"
+        default: "http://localhost:4200"
+      events_base_url:
+        description: "Backend (FastAPI) base URL"
+        default: "http://127.0.0.1:5500"
+
+defaults:
+  run:
+    working-directory: ui-tests
+
+jobs:
+  verify:
+    name: Type-check and collect (no app required)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - run: npm install
+      - name: Type-check
+        run: npx tsc --noEmit
+      - name: Collect tests (compile check, no execution)
+        run: npx playwright test --list
+
+  e2e:
+    name: Run UI suite against a live events stack
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    env:
+      UI_BASE_URL: ${{ github.event.inputs.ui_base_url }}
+      EVENTS_BASE_URL: ${{ github.event.inputs.events_base_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - run: npm install
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+      - name: Wait for the events stack to be reachable
+        run: |
+          for i in $(seq 1 60); do
+            if curl -sf "$EVENTS_BASE_URL/api/metadata" >/dev/null \
+               && curl -sf "$UI_BASE_URL/" >/dev/null; then
+              echo "events stack is up"; exit 0
+            fi
+            echo "waiting for $UI_BASE_URL and $EVENTS_BASE_URL ... ($i)"; sleep 5
+          done
+          echo "events stack not reachable; start it (make run) or pass a deployed URL"
+          exit 1
+      - name: Run the UI suite
+        run: npx playwright test
+      - name: Upload Playwright report
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-report
+          path: ui-tests/playwright-report/
+          retention-days: 7
